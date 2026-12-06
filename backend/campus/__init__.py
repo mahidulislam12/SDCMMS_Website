@@ -1,0 +1,1 @@
+# Campus Django app package

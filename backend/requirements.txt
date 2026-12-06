@@ -1,0 +1,6 @@
+Django>=4.2,<4.3
+djangorestframework>=3.14
+django-cors-headers>=4.3
+pymysql>=1.1
+bcrypt>=4.1
+PyJWT>=2.8
